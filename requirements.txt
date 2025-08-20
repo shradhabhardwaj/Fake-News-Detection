@@ -1,0 +1,14 @@
+kagglehub
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+tensorflow
+nltk
+shap
+joblib
+streamlit
+fastapi
+uvicorn
